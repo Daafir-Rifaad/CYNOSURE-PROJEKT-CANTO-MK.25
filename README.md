@@ -6,6 +6,8 @@ CYNOSURE PROJEKT CANTO MK.25 enhances the endgame capabilities of the Militech C
 
 The goal is to make the Canto a more capable endgame cyberdeck while allowing players to tailor its Blackwall Gateway quickhack to their preferred playstyle.
 
+[![Nexus Mods](https://img.shields.io/badge/Download_on_Nexus_Mods-E6832B?style=for-the-badge&logo=nexusmods&logoColor=white)](https://www.nexusmods.com/cyberpunk2077/mods/42413)
+
 ---
 
 ## Screenshots
