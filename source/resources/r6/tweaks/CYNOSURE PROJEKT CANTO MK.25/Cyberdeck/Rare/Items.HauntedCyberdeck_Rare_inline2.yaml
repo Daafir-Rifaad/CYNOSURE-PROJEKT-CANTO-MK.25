@@ -1,0 +1,5 @@
+Items.HauntedCyberdeck_Rare_inline2:
+  modifierType: Additive
+  statType: BaseStats.BufferSize
+  $type: gamedataConstantStatModifier_Record
+  value: 4

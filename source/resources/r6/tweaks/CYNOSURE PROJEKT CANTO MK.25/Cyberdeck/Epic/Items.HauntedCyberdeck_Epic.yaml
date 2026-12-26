@@ -1,0 +1,123 @@
+Items.HauntedCyberdeck_Epic:
+  animationParameters: []
+  animFeatureName: ItemData
+  animName: ui_garment_pose
+  animSetResource: ''
+  appearanceSuffixes: []
+  appearanceSuffixesOwnerOverride: []
+  attachmentSlots: []
+  blueprint: Items.CyberdeckBlueprint6Slots
+  buyPrice:
+    - Price.BaseCyberwarePrice
+    - Price.ItemQualityMultiplier
+    - Price.PlusTierMultiplier
+    - Price.CyberwareMultiplier
+    - Price.BuyPrice_StreetCred_Discount
+    - Items.BaseDeck_inline6
+  cameraForward: {x: 0, y: 0, z: 0}
+  cameraUp: {x: 0, y: 0, z: 0}
+  canDrop: True
+  connections: []
+  CraftingData: Items.HauntedCyberdeck_Epic_inline5
+  crosshair: Crosshairs.None
+  cyberwareType: Cyberdeck
+  deprecated: False
+  displayName: LocKey#91178
+  effectors: []
+  enableNpcRPGData: False
+  equipArea: EquipmentArea.SystemReplacementCW
+  equipAreas: []
+  equipPrereqs: []
+  friendlyName: ''
+  gameplayRestrictions:
+    - GameplayRestriction.VehicleCombatNoInterruptions
+  garmentOffset: 0
+  hairSkinnedMeshComponents: []
+  icon: UIIcon.ItemIcon
+  iconPath: blackwall_cyberdeck
+  isCached: False
+  isCoreCW: True
+  isCustomizable: False
+  isGarment: False
+  isPart: False
+  isSingleInstance: False
+  itemCategory: ItemCategory.Cyberware
+  itemType: ItemType.Cyberware
+  localizedDescription: LocKey#86794
+  localizedName: ''
+  mass: 1
+  minigameInstance: minigame_v2.DefaultItemMinigame
+  nextUpgradeItem: Items.HauntedCyberdeck_EpicPlus
+  objectActions:
+    - DeviceAction.DataExtractionClassHack
+    - DeviceAction.MalfunctionClassHack
+    - DeviceAction.ToggleStateClassHack
+    - DeviceAction.TurretToggleStateClassHack
+    - DeviceAction.TakeControlCameraClassHack
+    - DeviceAction.VehicleForceBrakesClassHack
+    - DeviceAction.OverloadClassHack
+    - DeviceAction.TakeControlClassHack
+    - DeviceAction.TurretOverloadClassHack
+    - DeviceAction.OverrideAttitudeClassHack
+    - DeviceAction.HighPitchNoiseQuickHack
+    - DeviceAction.TurretToggleStateClassLvl2Hack
+    - DeviceAction.VehicleAccelerateClassHack
+    - DeviceAction.TakeControlVehicleClassHack
+    - DeviceAction.SetDeviceTagKillMode
+    - DeviceAction.OverrideAttitudeClassLvl3Hack
+    - DeviceAction.TurretToggleStateClassLvl3Hack
+    - DeviceAction.VehicleExplodeClassHack
+    - DeviceAction.OverloadClassLvl4Hack
+    - DeviceAction.TurretOverrideAttitudeClassHack
+    - DeviceAction.OverrideAttitudeClassLvl4Hack
+    - DeviceAction.TurretToggleStateClassLvl4Hack
+    - DeviceAction.ServerOverloadClassHack
+    - DeviceAction.TurretOverrideAttitudeClassLvl5Hack
+    - DeviceAction.OverrideAttitudeClassLvl5Hack
+    - DeviceAction.TurretToggleStateClassLvl5Hack
+  OnAttach: []
+  OnEquip:
+    - Items.BaseDeck_inline0
+    - Items.BaseDeck_inline3
+    - Items.HauntedCyberdeck_inline2
+    - EquipmentGLP.BlackwallProgramLvl3
+    - Items.HauntedCyberdeck_Epic_inline2
+  OnLooted: []
+  parts: []
+  placementSlots: []
+  powerLevelDeterminedByParent: False
+  previewBBoxOverride: []
+  quality: Quality.Epic
+  qualityRestrictedByParent: False
+  replicateWhenNotActive: False
+  requiredSlots: []
+  savable: False
+  sellPrice:
+    - Price.BaseCyberwarePrice
+    - Price.ItemQualityMultiplier
+    - Price.PlusTierMultiplier
+    - Price.CyberwareMultiplier
+    - Price.CyberwareSellMultiplier
+    - Items.BaseDeck_inline7
+  slotPartList:
+    - Items.GenericRootSlotItem
+    - Items.HauntedCyberdeck_Epic_inline0
+  slotPartListPreset: []
+  statModifierGroups: []
+  statModifiers:
+    - Quality.IconicItem
+  statPools: []
+  tags:
+    - Cyberware
+    - HideInBackpackUI
+    - Cyberdeck
+    - Haunted_Deck
+  $type: gamedataItem_Record
+  upgradeCostMult: 3.5
+  useHeadgearGarmentAggregator: False
+  useNewSpawnMethod: False
+  usesVariants: True
+  variants:
+    - Variants.Humanity33Cost
+  visualTags: []
+  weakspots: []

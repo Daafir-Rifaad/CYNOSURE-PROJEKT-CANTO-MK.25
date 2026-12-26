@@ -1,0 +1,12 @@
+QuickHack.BaseBlackWallHack_inline6:
+  applyOverclock: True
+  bonusJumps: 0
+  effectorClassName: SpreadInitEffector
+  objectAction: QuickHack.BlackWallHack
+  prereqRecord: Prereqs.AlwaysTruePrereq
+  removeAfterActionCall: False
+  removeAfterPrereqCheck: False
+  spreadCount: -1
+  spreadDistance: 20 
+  statModifierGroups: []
+  $type: gamedataSpreadInitEffector_Record

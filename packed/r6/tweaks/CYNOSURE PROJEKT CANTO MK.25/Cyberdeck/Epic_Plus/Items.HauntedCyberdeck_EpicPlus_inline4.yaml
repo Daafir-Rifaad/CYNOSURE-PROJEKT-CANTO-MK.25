@@ -1,0 +1,5 @@
+Items.HauntedCyberdeck_EpicPlus_inline4:
+  modifierType: Additive
+  statType: BaseStats.BufferSize
+  $type: gamedataConstantStatModifier_Record
+  value: 6

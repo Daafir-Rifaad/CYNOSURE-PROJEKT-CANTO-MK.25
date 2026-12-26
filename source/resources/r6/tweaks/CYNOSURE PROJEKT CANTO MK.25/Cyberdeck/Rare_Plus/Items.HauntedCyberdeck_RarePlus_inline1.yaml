@@ -1,0 +1,5 @@
+Items.HauntedCyberdeck_RarePlus_inline1:
+  modifierType: Additive
+  statType: BaseStats.Memory
+  $type: gamedataConstantStatModifier_Record
+  value: 10
