@@ -1,0 +1,3 @@
+Items.CyberdeckBlueprint8Slots:
+  rootElement: Items.CyberdeckBlueprint8Slots_inline0
+  $type: gamedataItemBlueprint_Record

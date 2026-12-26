@@ -1,0 +1,4 @@
+Items.CyberdeckBlueprint8Slots_inline2:
+  childElements: []
+  slot: AttachmentSlots.CyberdeckProgram2
+  $type: gamedataItemBlueprintElement_Record
