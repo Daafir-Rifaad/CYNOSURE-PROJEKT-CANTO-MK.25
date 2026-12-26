@@ -59,7 +59,6 @@ The predefined cyberdeck upgrades are not configurable. Only the Blackwall Gatew
 
 The following are required to use the mod:
 
-- Cyberpunk 2077
 - Phantom Liberty DLC
 - Militech Canto cyberdeck - either via story progression or saves editor
 - Cyber Engine Tweaks (CET)
