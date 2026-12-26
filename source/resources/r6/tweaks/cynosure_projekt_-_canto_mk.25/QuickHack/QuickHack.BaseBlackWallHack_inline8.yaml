@@ -1,0 +1,6 @@
+QuickHack.BaseBlackWallHack_inline8:
+  modifierType: Additive
+  statType: BaseStats.Memory
+  $type: gamedataConstantStatModifier_Record
+  value: 6
+# base RAM value - initially 12 

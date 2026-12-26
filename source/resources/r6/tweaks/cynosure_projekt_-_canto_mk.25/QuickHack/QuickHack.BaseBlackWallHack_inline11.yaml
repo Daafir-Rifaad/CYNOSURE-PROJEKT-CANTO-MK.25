@@ -1,0 +1,6 @@
+QuickHack.BaseBlackWallHack_inline11:
+  modifierType: Additive
+  statType: BaseStats.QuickHackUpload
+  $type: gamedataConstantStatModifier_Record
+  value: 1
+# upload time - initially 9
