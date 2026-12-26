@@ -1,0 +1,5 @@
+Items.HauntedCyberdeck_LegendaryPlusPlus_inline3:
+  modifierType: Additive
+  statType: BaseStats.Memory
+  $type: gamedataConstantStatModifier_Record
+  value: 27

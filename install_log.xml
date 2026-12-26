@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<InstalLog Project="CYNOSURE PROJEKT - CANTO MK.25" Build_date="12/27/2026 12:38:44 AM">
+  <Files>
+    <Directory Path="C:\Games\Cyberpunk 2077\bin">
+      <Directory Path="C:\Games\Cyberpunk 2077\bin\x64">
+        <Directory Path="C:\Games\Cyberpunk 2077\bin\x64\plugins">
+          <Directory Path="C:\Games\Cyberpunk 2077\bin\x64\plugins\cyber_engine_tweaks">
+            <Directory Path="C:\Games\Cyberpunk 2077\bin\x64\plugins\cyber_engine_tweaks\mods">
+              <Directory Path="C:\Games\Cyberpunk 2077\bin\x64\plugins\cyber_engine_tweaks\mods\CynosureProjekt_canto_mk25">
+                <file>C:\Games\Cyberpunk 2077\bin\x64\plugins\cyber_engine_tweaks\mods\CynosureProjekt_canto_mk25\init.lua</file>
+              </Directory>
+            </Directory>
+          </Directory>
+        </Directory>
+      </Directory>
+    </Directory>
+    <Directory Path="C:\Games\Cyberpunk 2077\r6">
+      <Directory Path="C:\Games\Cyberpunk 2077\r6\tweaks">
+        <Directory Path="C:\Games\Cyberpunk 2077\r6\tweaks\cynosure_projekt_-_canto_mk.25">
+          <Directory Path="C:\Games\Cyberpunk 2077\r6\tweaks\cynosure_projekt_-_canto_mk.25\Blueprint">
+            <file>C:\Games\Cyberpunk 2077\r6\tweaks\cynosure_projekt_-_canto_mk.25\Blueprint\Items.CyberdeckBlueprint9Slots.yaml</file>
+            <file>C:\Games\Cyberpunk 2077\r6\tweaks\cynosure_projekt_-_canto_mk.25\Blueprint\Items.CyberdeckBlueprint9Slots_inline0.yaml</file>
+            <file>C:\Games\Cyberpunk 2077\r6\tweaks\cynosure_projekt_-_canto_mk.25\Blueprint\Items.CyberdeckBlueprint9Slots_inline1.yaml</file>
+            <file>C:\Games\Cyberpunk 2077\r6\tweaks\cynosure_projekt_-_canto_mk.25\Blueprint\Items.CyberdeckBlueprint9Slots_inline2.yaml</file>
+            <file>C:\Games\Cyberpunk 2077\r6\tweaks\cynosure_projekt_-_canto_mk.25\Blueprint\Items.CyberdeckBlueprint9Slots_inline3.yaml</file>
+            <file>C:\Games\Cyberpunk 2077\r6\tweaks\cynosure_projekt_-_canto_mk.25\Blueprint\Items.CyberdeckBlueprint9Slots_inline4.yaml</file>
+            <file>C:\Games\Cyberpunk 2077\r6\tweaks\cynosure_projekt_-_canto_mk.25\Blueprint\Items.CyberdeckBlueprint9Slots_inline5.yaml</file>
+            <file>C:\Games\Cyberpunk 2077\r6\tweaks\cynosure_projekt_-_canto_mk.25\Blueprint\Items.CyberdeckBlueprint9Slots_inline6.yaml</file>
+            <file>C:\Games\Cyberpunk 2077\r6\tweaks\cynosure_projekt_-_canto_mk.25\Blueprint\Items.CyberdeckBlueprint9Slots_inline7.yaml</file>
+            <file>C:\Games\Cyberpunk 2077\r6\tweaks\cynosure_projekt_-_canto_mk.25\Blueprint\Items.CyberdeckBlueprint9Slots_inline8.yaml</file>
+            <file>C:\Games\Cyberpunk 2077\r6\tweaks\cynosure_projekt_-_canto_mk.25\Blueprint\Items.CyberdeckBlueprint9Slots_inline9.yaml</file>
+            <Directory Path="C:\Games\Cyberpunk 2077\r6\tweaks\cynosure_projekt_-_canto_mk.25\Blueprint\AttachmentSlot9">
+              <file>C:\Games\Cyberpunk 2077\r6\tweaks\cynosure_projekt_-_canto_mk.25\Blueprint\AttachmentSlot9\AttachmentSlots.CyberdeckProgram9.yaml</file>
+            </Directory>
+          </Directory>
+          <Directory Path="C:\Games\Cyberpunk 2077\r6\tweaks\cynosure_projekt_-_canto_mk.25\Cyberdeck">
+            <Directory Path="C:\Games\Cyberpunk 2077\r6\tweaks\cynosure_projekt_-_canto_mk.25\Cyberdeck\Epic">
+              <file>C:\Games\Cyberpunk 2077\r6\tweaks\cynosure_projekt_-_canto_mk.25\Cyberdeck\Epic\Items.HauntedCyberdeck_Epic.yaml</file>
+            </Directory>
+            <Directory Path="C:\Games\Cyberpunk 2077\r6\tweaks\cynosure_projekt_-_canto_mk.25\Cyberdeck\Epic_Plus">
+              <file>C:\Games\Cyberpunk 2077\r6\tweaks\cynosure_projekt_-_canto_mk.25\Cyberdeck\Epic_Plus\Items.HauntedCyberdeck_EpicPlus.yaml</file>
+            </Directory>
+            <Directory Path="C:\Games\Cyberpunk 2077\r6\tweaks\cynosure_projekt_-_canto_mk.25\Cyberdeck\Leg">
+              <file>C:\Games\Cyberpunk 2077\r6\tweaks\cynosure_projekt_-_canto_mk.25\Cyberdeck\Leg\Items.HauntedCyberdeck_Legendary.yaml</file>
+            </Directory>
+            <Directory Path="C:\Games\Cyberpunk 2077\r6\tweaks\cynosure_projekt_-_canto_mk.25\Cyberdeck\Leg_Plus">
+              <file>C:\Games\Cyberpunk 2077\r6\tweaks\cynosure_projekt_-_canto_mk.25\Cyberdeck\Leg_Plus\Items.HauntedCyberdeck_LegendaryPlus.yaml</file>
+            </Directory>
+            <Directory Path="C:\Games\Cyberpunk 2077\r6\tweaks\cynosure_projekt_-_canto_mk.25\Cyberdeck\Leg_Plus_Plus">
+              <file>C:\Games\Cyberpunk 2077\r6\tweaks\cynosure_projekt_-_canto_mk.25\Cyberdeck\Leg_Plus_Plus\Items.HauntedCyberdeck_LegendaryPlusPlus.yaml</file>
+              <file>C:\Games\Cyberpunk 2077\r6\tweaks\cynosure_projekt_-_canto_mk.25\Cyberdeck\Leg_Plus_Plus\Items.HauntedCyberdeck_LegendaryPlusPlus_inline3.yaml</file>
+              <file>C:\Games\Cyberpunk 2077\r6\tweaks\cynosure_projekt_-_canto_mk.25\Cyberdeck\Leg_Plus_Plus\Items.HauntedCyberdeck_LegendaryPlusPlus_inline4.yaml</file>
+            </Directory>
+            <Directory Path="C:\Games\Cyberpunk 2077\r6\tweaks\cynosure_projekt_-_canto_mk.25\Cyberdeck\Rare">
+              <file>C:\Games\Cyberpunk 2077\r6\tweaks\cynosure_projekt_-_canto_mk.25\Cyberdeck\Rare\Items.HauntedCyberdeck_Rare.yaml</file>
+            </Directory>
+            <Directory Path="C:\Games\Cyberpunk 2077\r6\tweaks\cynosure_projekt_-_canto_mk.25\Cyberdeck\Rare_Plus">
+              <file>C:\Games\Cyberpunk 2077\r6\tweaks\cynosure_projekt_-_canto_mk.25\Cyberdeck\Rare_Plus\Items.HauntedCyberdeck_RarePlus.yaml</file>
+            </Directory>
+          </Directory>
+        </Directory>
+      </Directory>
+    </Directory>
+  </Files>
+</InstalLog>

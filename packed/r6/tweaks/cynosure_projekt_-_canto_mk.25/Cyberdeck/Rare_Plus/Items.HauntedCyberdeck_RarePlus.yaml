@@ -1,4 +1,4 @@
-Items.HauntedCyberdeck:
+Items.HauntedCyberdeck_RarePlus:
   animationParameters: []
   animFeatureName: ItemData
   animName: ui_garment_pose
@@ -46,6 +46,7 @@ Items.HauntedCyberdeck:
   localizedName: ''
   mass: 1
   minigameInstance: minigame_v2.DefaultItemMinigame
+  nextUpgradeItem: Items.HauntedCyberdeck_Epic
   objectActions:
     - DeviceAction.DataExtractionClassHack
     - DeviceAction.MalfunctionClassHack
@@ -78,12 +79,14 @@ Items.HauntedCyberdeck:
     - Items.BaseDeck_inline0
     - Items.BaseDeck_inline3
     - Items.HauntedCyberdeck_inline2
+    - EquipmentGLP.BlackwallProgramLvl2
+    - Items.HauntedCyberdeck_RarePlus_inline0
   OnLooted: []
   parts: []
   placementSlots: []
   powerLevelDeterminedByParent: False
   previewBBoxOverride: []
-  quality: Quality.Rare
+  quality: Quality.RarePlus
   qualityRestrictedByParent: False
   replicateWhenNotActive: False
   requiredSlots: []
