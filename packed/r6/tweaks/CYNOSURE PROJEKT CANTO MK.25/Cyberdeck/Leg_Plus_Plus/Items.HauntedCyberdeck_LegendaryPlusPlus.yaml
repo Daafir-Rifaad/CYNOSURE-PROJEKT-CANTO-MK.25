@@ -6,7 +6,7 @@ Items.HauntedCyberdeck_LegendaryPlusPlus:
   appearanceSuffixes: []
   appearanceSuffixesOwnerOverride: []
   attachmentSlots: []
-  blueprint: Items.CyberdeckBlueprint8Slots
+  blueprint: Items.CyberdeckBlueprint7Slots
   buyPrice:
     - Price.BaseCyberwarePrice
     - Price.ItemQualityMultiplier
