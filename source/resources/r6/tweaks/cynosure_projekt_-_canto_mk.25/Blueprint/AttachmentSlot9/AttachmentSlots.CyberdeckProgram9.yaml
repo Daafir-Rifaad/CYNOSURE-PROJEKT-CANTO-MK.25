@@ -1,0 +1,6 @@
+AttachmentSlots.CyberdeckProgram9:
+  customOffset: {x: 0, y: 0, z: 0}
+  entitySlotName: CyberdeckProgram9
+  localizedName: Cyberware Slot
+  tagsForActiveItemCycling: []
+  $type: gamedataAttachmentSlot_Record
